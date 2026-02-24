@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    body{
+        background: url(home.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+     fieldset{
+        background: rgba(208, 244, 217, 0.2);
+        border-radius: 5px;
+        padding-top: 20px;
+        border: none;
+        color: white;
+        border-bottom-right-radius: 100px;
+        border-bottom-left-radius: 100px;
+     }
+     input{
+        border: none;
+        height: 30px;
+        border-radius: 5px;
+        border-bottom: 3px solid red;
+     }
+
+</style>
+</head>
+<body>
+    <center> 
+    <fieldset style="width: 300px;">
+        <legend style="text-align: center;"> <h1>Form Page</h1></legend>
+        <form action="" mathod="get">
+        <input type="text" placeholder="Name" name="uname" required><br><br>
+        <input type="email" placeholder="email" name="ename" required><br><br>
+        <input type="number" placeholder="number" name="unum" required><br><br>
+        <input type="password" placeholder="password" name="passwd" required><br><br>
+        <input type="password" placeholder="confirm password" name="passwd" required><br><br>
+         <b>Gender -</b> Male 
+        <input type="radio" name="a"value="male" required> 
+        female 
+        <input type="radio" name="a" value="female" required> <br><br>
+        <button onclick="demo()">Submit</button>
+        </form>
+    </fieldset>
+</center>
+    <script>
+    function demo(){
+        alert("successful")
+    }
+    </script>
+</body>
+</html>
